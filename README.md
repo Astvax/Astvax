@@ -1,65 +1,39 @@
 <div align="center">
   <img src="./geass.gif" width="100%" alt="Astvax — C/C++ Developer">
 </div>
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
 
-class Developer {
-private:
-    std::string name = "Albert";
-    std::string nickname = "Astvax";
-    std::string role = "Junior C/C++ Developer";
+<div align="center">ABOUT ME
+Junior developer passionate about C/C++, software engineering and understanding how things work under the hood.
+</div><table>
+<tr>
+<td width="50%" valign="top">💻 Languages
+- C / C++
+- Python
+- Swift
+- HTML / CSS
+🛠 Tools
+- Git & GitHub
+- Linux
+- Neovim
+- VS Code
+- Docker
+</td>
+<td width="50%" valign="top">🚀 Interests
+- Game Development
+- 2D Graphics
+- Algorithms
+- Low-level Programming
+- Performance Optimization
+🎯 Current Focus
+- Improving C++ skills
+- Data Structures
+- Software Architecture
+- Personal Projects
+</td>
+</tr>
+</table><div align="center">📫 CONTACT
 
-    std::vector<std::string> languages = {
-        "C", "C++", "Python", "Swift"
-    };
 
-    std::vector<std::string> interests = {
-        "Game Development",
-        "2D Graphics",
-        "Algorithms",
-        "Low-level Programming"
-    };
-
-public:
-    void introduce() {
-        std::cout << "Hi! I'm " << name << " ("
-                  << nickname << ")\n";
-
-        std::cout << "I'm a " << role << ".\n";
-
-        std::cout << "I enjoy building software from scratch, "
-                  << "exploring how things work under the hood "
-                  << "and learning new technologies.\n";
-    }
-
-    void currentGoals() {
-        std::cout << "\n// Current goals:\n";
-        std::cout << "- Improve my C++ skills\n";
-        std::cout << "- Build interesting projects\n";
-        std::cout << "- Learn more about computer science\n";
-        std::cout << "- Create something meaningful\n";
-    }
-};
-
-int main() {
-    Developer astvax;
-
-    astvax.introduce();
-    astvax.currentGoals();
-
-    return 0;
-}
+Always learning. Always building.
+</div>
 ```
-
----
-
-### Contact
-
-Telegram: [@Astvax](https://t.me/Astvax)
-
-\<p align="center">
-&#x20; \<i>Always learning. Always building.\</i>
-\</p>
