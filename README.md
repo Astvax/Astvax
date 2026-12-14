@@ -1,5 +1,6 @@
-\<p align="center">   \<img src="geass.gif" width="100%" alt="Astvax — C/C++ Developer"> \</p>
-
+<div align="center">
+  <img src="./geass.gif" width="100%" alt="Astvax — C/C++ Developer">
+</div>
 ```cpp
 #include <iostream>
 #include <string>
