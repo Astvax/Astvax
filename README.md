@@ -12,29 +12,15 @@
 
 ```cpp
 #include <iostream>
-#include <string>
-#include <vector>
 
-class Developer {
-public:
-    std::string name = "Albert";
-    std::string nickname = "Astvax";
+void quote() {
+    std::cout << "When we lose our principles, we invite chaos." << std::endl;
+}
 
-    std::vector<std::string> languages = {
-        "C", "C++", "Python", "Swift"
-    };
-
-    std::vector<std::string> interests = {
-        "Game Development",
-        "Low-level Programming",
-        "Algorithms",
-        "2D Graphics"
-    };
-
-    void say_hello() {
-        std::cout << "Always learning. Always building.\n";
-    }
-};
+int main() {
+    quote();
+    return 0;
+}
 ```
 
 <h3 align="center">⚡ Tech Stack</h3>
