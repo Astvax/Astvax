@@ -1,4 +1,4 @@
-\<p align="center">   \<img src="assets/header.png" width="100%" alt="Astvax — C/C++ Developer"> \</p>
+\<p align="center">   \<img src="geass.gif" width="100%" alt="Astvax — C/C++ Developer"> \</p>
 
 ```cpp
 #include <iostream>
