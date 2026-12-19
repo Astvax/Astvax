@@ -28,7 +28,7 @@ int main() {
 <h3 align="center">📊 GitHub Statistics</h3>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Astvax&show_icons=true&theme=github_dark&hide_border=true">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Astvax&show_icons=true&theme=github_dark&hide_border=true&hide=contribs">
   <img height="165" src="https://github-readme-streak-stats.demolab.com?user=Astvax&theme=github-dark-blue&hide_border=true">
   <br>
   <img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astvax&layout=compact&theme=github_dark&hide_border=true&langs_count=5">
