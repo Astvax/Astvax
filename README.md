@@ -3,7 +3,6 @@
   <h1><i>@Astvax</i></h1>
   <p>Junior C/C++ Developer · Linux Enthusiast</p>
   <a href="https://t.me/Astvax">Telegram</a> ·
-  <a href="https://github.com/Astvax">GitHub</a>
 </div>
 
 ```cpp
