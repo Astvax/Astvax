@@ -24,7 +24,6 @@ int main() {
   <img src="https://skillicons.dev/icons?i=c,cpp,python,swift,html,css,linux,cmake,git,github,neovim,vscode,docker">
 </div>
 
-<h3 align="center">📊 Most Used Languages</h3>
 
 <div align="center">
   <img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astvax&layout=compact&theme=github_dark&hide_border=true&langs_count=6">
