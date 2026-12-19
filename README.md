@@ -21,7 +21,7 @@ int main() {
 <h3 align="center">⚡ Tech Stack</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,swift,linux,git,github,neovim,vscode,docker">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,swift,linux,cmake,git,github,neovim,vscode,docker">
 </div>
 
 <h3 align="center">📊 Most Used Languages</h3>
