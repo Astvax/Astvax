@@ -25,12 +25,10 @@ int main() {
 </div>
 
 
+<h3 align="center">📊 Most Used Languages</h3>
+
 <div align="center">
-  <img
-    width="65%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astvax&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=6"
-    alt="Most Used Languages"
-  />
+  <img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astvax&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages">
 </div>
 
 <div align="center">
