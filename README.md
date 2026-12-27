@@ -28,7 +28,7 @@ int main() {
 <h3 align="center">📊 Most Used Languages</h3>
 
 <div align="center">
-  <img width="65%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Astvax&layout=compact&theme=github_dark&hide_border=true&langs_count=6&bg_color=00000000" alt="Most Used Languages">
+  <img width="65%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Astvax&layout=compact&theme=github_dark&hide_border=true&langs_count=6&bg_color=00000000&text_color=e6edf3&title_color=e6edf3&hide_title=true" alt="Most Used Languages">
 </div>
 
 
