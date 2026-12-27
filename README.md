@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="./geass.gif" width="100%" alt="Astvax">
   <h1><i>@Astvax</i></h1>
@@ -24,11 +25,10 @@ int main() {
   <img src="https://skillicons.dev/icons?i=c,cpp,python,swift,html,css,linux,cmake,git,github,neovim,vscode,docker">
 </div>
 
-
 <h3 align="center">📊 Most Used Languages</h3>
 
 <div align="center">
-  <img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astvax&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages">
+  <img width="65%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Astvax&theme=github_dark" alt="Most Used Languages">
 </div>
 
 <div align="center">
